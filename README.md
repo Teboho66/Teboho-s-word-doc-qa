@@ -138,6 +138,11 @@ Greedy Argmax → Answer tokens → Decode → String
 **Training time**: ~15–45 minutes on CPU; ~3–8 minutes with GPU (WGPU backend), depending on corpus size.
 
 ### Model Performance
+<img width="1910" height="920" alt="image" src="https://github.com/user-attachments/assets/f57ca0cb-971c-4301-9f9d-329a326695a8" />
+<img width="1918" height="918" alt="image" src="https://github.com/user-attachments/assets/566a4337-24f2-4830-9db0-0cc8881dc35f" />
+<img width="1916" height="896" alt="image" src="https://github.com/user-attachments/assets/030b5b9b-5b2d-437e-a6cd-b2665be9164e" />
+<img width="1916" height="913" alt="image" src="https://github.com/user-attachments/assets/e21c08bf-fd0d-498f-9e04-00aa46eb285b" />
+
 
 **Example Questions and Answers** (run after training):
 ```bash
